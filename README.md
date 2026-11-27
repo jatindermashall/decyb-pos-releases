@@ -9,10 +9,7 @@ Windows installers and update files for Decyb POS and the brand apps built from 
 | **Decyb POS** | Every restaurant on Decyb              | `Decyb-POS-Setup-<version>.exe` | `latest.yml`    |
 | **Gurh Chai** | Gurh Chai counters (own name and icon) | `Gurh-Chai-Setup-<version>.exe` | `gurh-chai.yml` |
 
-Download the installer from the [latest release](https://github.com/jatindermashall/decyb-pos-releases/releases/latest). Current version: **1.13.0**.
-
-- [Decyb-POS-Setup-1.13.0.exe](https://github.com/jatindermashall/decyb-pos-releases/releases/download/v1.13.0/Decyb-POS-Setup-1.13.0.exe)
-- [Gurh-Chai-Setup-1.13.0.exe](https://github.com/jatindermashall/decyb-pos-releases/releases/download/v1.13.0/Gurh-Chai-Setup-1.13.0.exe)
+Download the installer for your app from the [latest release](https://github.com/jatindermashall/decyb-pos-releases/releases/latest) (under **Assets**).
 
 ## Installing
 
